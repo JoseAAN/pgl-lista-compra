@@ -1,3 +1,108 @@
 <resources>
+    <!-- GENERAL Y NAVEGACIÓN (Ruta / AppListaCompraMainScreen) -->
     <string name="app_name">ProyectoListaCompra</string>
+    <string name="menu_abrir">Abrir menú lateral</string>
+    <string name="tab_listas">Listas</string>
+    <string name="tab_historial">Historial</string>
+    <string name="btn_crear_lista">Crear Lista</string>
+    <string name="titulo_detalle_lista">Detalle Lista</string>
+    <string name="titulo_anadir_articulo">Añadir artículo</string>
+
+    <!-- RECURSOS COMPARTIDOS ENTRE VARIAS PANTALLAS -->
+
+    <!-- Botones y formatos comunes -->
+    <string name="btn_cancelar">Cancelar</string>
+    <string name="btn_hecho">Hecho</string>
+    <string name="btn_confirmar">Confirmar</string>
+    <string name="btn_anadir_articulo">Añadir artículo</string>
+    <string name="btn_descartar_item">Descartar</string>
+    <string name="formato_precio">%1$.2f€</string>
+
+    <!-- Estados de lista -->
+    <string name="estado_pendiente">Pendiente</string>
+    <string name="estado_finalizada">Finalizada</string>
+    <string name="estado_incompleta">Incompleta</string>
+
+    <!-- Categorías de productos -->
+    <string name="cat_bebidas">Bebidas</string>
+    <string name="cat_lacteos">Lácteos</string>
+    <string name="cat_frutas">Frutas</string>
+    <string name="cat_embutido">Embutido</string>
+    <string name="cat_higiene">Higiene</string>
+    <string name="cat_otros">Otros</string>
+
+    <!-- Campos y controles de artículo (Añadir / Editar / Fila) -->
+    <string name="label_nombre_articulo">NOMBRE ARTÍCULO</string>
+    <string name="label_cantidad">Cantidad</string>
+    <string name="label_precio">Precio (€)</string>
+    <string name="desc_restar_cantidad">Disminuir cantidad</string>
+    <string name="desc_sumar_cantidad">Aumentar cantidad</string>
+
+    <!-- PANTALLA LISTAS E HISTORIAL (PantallaListasScreen) -->
+    <string name="lista_vacia">No hay listas todavía. Pulsa en Crear Lista.</string>
+    <string name="btn_crear_listas">Crear Lista</string>
+
+    <!-- PANTALLA CREAR LISTA (PantallaCrearListasScreen) -->
+    <string name="titulo_crear_lista">Crear Lista</string>
+    <string name="hint_nueva_lista">Nueva Lista</string>
+    <string name="label_color">Color</string>
+    <string name="label_icono">Icono</string>
+    <string name="toast_lista_creada">Lista "%1$s" creada</string>
+
+    <!-- PANTALLA AÑADIR ARTÍCULO (PantallaAnadirArticuloScreen) -->
+    <string name="hint_nombre_articulo">Ej. Manzanas</string>
+    <string name="desc_hacer_foto">Hacer foto al producto</string>
+    <string name="desc_dictado_voz">Dictar producto por voz</string>
+    <string name="toast_articulo_anadido">Añadido "%1$s" (x%2$d)</string>
+
+    <!-- PANTALLA DETALLE DE LISTA (PantallaDetalleListaScreen) -->
+    <!-- Cabecera, carga y fases -->
+    <string name="btn_volver">Volver a listas</string>
+    <string name="cargando_datos">Cargando lista…</string>
+    <string name="error_lista_no_encontrada">No se encontró la lista seleccionada.</string>
+    <string name="titulo_preparar_lista">Preparar lista</string>
+    <string name="badge_solo_lectura">Historial (Solo lectura)</string>
+    <string name="btn_ver_pendientes">Productos pendientes (%1$d)</string>
+
+    <!-- Acciones principales de fase e historial -->
+    <string name="btn_ir_a_comprar">Ir a comprar</string>
+    <string name="btn_editar_articulos">Editar / Añadir artículos</string>
+    <string name="btn_finalizar_lista">Finalizar lista</string>
+    <string name="btn_reutilizar_lista">Repetir esta compra</string>
+
+    <!-- Diálogo renombrar lista -->
+    <string name="titulo_renombrar_lista">Renombrar lista</string>
+    <string name="desc_renombrar_lista">Editar el nombre de la lista</string>
+
+    <!-- Diálogo eliminar lista pendiente -->
+    <string name="desc_eliminar_lista">Eliminar lista</string>
+    <string name="confirmar_eliminar_lista_titulo">¿Eliminar esta lista?</string>
+    <string name="confirmar_eliminar_lista_msg">Se borrará la lista "%1$s" y todos sus artículos.</string>
+    <string name="btn_eliminar">Eliminar</string>
+
+    <!-- Diálogo finalizar compra -->
+    <string name="confirmar_finalizar_titulo">¿Finalizar la compra?</string>
+    <string name="confirmar_finalizar_msg_completa">Se han adquirido todos los artículos.</string>
+    <string name="confirmar_finalizar_msg_incompleta">Aún quedan artículos por adquirir; se añadirán a recordatorios para futuras compras.</string>
+
+    <!-- Diálogo editar artículo -->
+    <string name="titulo_editar_articulo">Editar artículos</string>
+    <string name="label_nota">Nota</string>
+
+    <!-- Avisos Toast del detalle -->
+    <string name="toast_lista_renombrada">Lista renombrada a "%1$s"</string>
+    <string name="toast_articulo_eliminado">Artículo "%1$s" eliminado</string>
+    <string name="toast_articulo_editado">Artículo actualizado</string>
+    <string name="toast_compra_finalizada">Compra finalizada y guardada en el historial</string>
+    <string name="toast_lista_reutilizada">Nueva lista "%1$s" creada desde el historial</string>
+    <string name="toast_lista_eliminada">Lista "%1$s" eliminada</string>
+
+    <!-- DIÁLOGO PRODUCTOS PENDIENTES (DialogoProductosPendientes) -->
+    <string name="titulo_recordatorio">Productos pendientes de la última compra</string>
+    <string name="btn_anadir_todos">Añadir todos</string>
+    <string name="btn_descartar_todos">Descartar todos</string>
+    <string name="confirmar_anadir_todos_titulo">¿Añadir todos los pendientes?</string>
+    <string name="confirmar_anadir_todos_msg">Se añadirán todos los artículos pendientes de compras anteriores a esta lista.</string>
+    <string name="confirmar_descartar_todos_titulo">¿Descartar todos los pendientes?</string>
+    <string name="confirmar_descartar_todos_msg">Se descartarán estos recordatorios permanentemente y no volverán a sugerirse.</string>
 </resources>
