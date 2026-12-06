@@ -27,10 +27,10 @@ Se ha implementado el flujo completo planificado en los mockups de la UT1, estru
 ## 3. Comparativa: Mockups UT1 vs. Aplicación Real
 
 Las pruebas visuales se han realizado en dos dispositivos virtuales (AVD) con distintas resoluciones y factores de forma:
-* **AVD 1:** [Ej. Pixel 5 — 1080x2340 px, API 34]
-* **AVD 2:** [Ej. Pixel 8 Pro — 1344x2992 px, API 34]
+* **AVD 1:** [Pixel 8a — 1080x2400 px, API 37.2]
+* **AVD 2:** [Pixel 9 Pro XL — 1344x2992 px, API 37]
 
-| Pantalla | Mockup UT1 | App Real (AVD 1) | App Real (AVD 2) |
+| Pantalla | Mockup UT1 | App Real (Pixel 8a) | App Real (Pixel 9 Pro XL) |
 | :--- | :---: | :---: | :---: |
 | **Listado Principal** | ![Mockup Inicio](docs/mockup_inicio.png) | ![AVD1 Inicio](docs/avd1_inicio.png) | ![AVD2 Inicio](docs/avd2_inicio.png) |
 | **Detalle / Modo Compra** | ![Mockup Detalle](docs/mockup_detalle.png) | ![AVD1 Detalle](docs/avd1_detalle.png) | ![AVD2 Detalle](docs/avd2_detalle.png) |
